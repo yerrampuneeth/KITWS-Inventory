@@ -1,0 +1,6 @@
+{
+  "name": "KITSW College Inventory Store",
+  "description": "A secure inventory store management application for KITSW college. Tracks daily purchases, department-wise indents, and sales, with year-wise data stored directly in Google Sheets in the user's Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
